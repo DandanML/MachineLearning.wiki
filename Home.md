@@ -1,6 +1,6 @@
 Welcome to the MachineLearning wiki!
 
-There are tons of information online on machine learning. During the past one year of my journey of machine learning, I found the following resources are particular useful for me.
+There are tons of information online on machine learning. During my journey of machine learning, I found the following resources are particularly useful for me.
 
 * Andrew Ng's machine learning course on coursera:
 https://www.coursera.org/learn/machine-learning/home/welcome
