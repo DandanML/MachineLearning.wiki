@@ -2,9 +2,10 @@ Welcome to the MachineLearning wiki!
 
 There are tons of information online on machine learning. During my journey of machine learning, I found the following resources are particularly useful for me.
 
-* Andrew Ng's machine learning course on coursera:
+* Andrew Ng's machine learning course on coursera (it definitely worth taking multiple times)
 
 https://www.coursera.org/learn/machine-learning/home/welcome
+
 * machine learning course from Cal tech (focus more on theory)
 
 https://youtu.be/mbyG85GZ0PI
@@ -24,7 +25,8 @@ http://outlace.com/rlpart1.html
 
 http://adventuresinmachinelearning.com/neural-networks-tutorial/
 
-*RNN/LSTM
+* good blog:
+https://machinelearningmastery.com/start-here/
 
 
 
