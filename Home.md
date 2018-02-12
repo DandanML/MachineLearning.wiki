@@ -28,6 +28,9 @@ http://adventuresinmachinelearning.com/neural-networks-tutorial/
 * good blog:
 https://machinelearningmastery.com/start-here/
 
+*Pandas Python tutorial video
+https://www.youtube.com/watch?v=Iqjy9UqKKuo&list=PLQVvvaa0QuDc-3szzjeP6N6b0aDrrKyL-&index=1
+
 
 
 
