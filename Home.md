@@ -14,6 +14,7 @@ https://youtu.be/mbyG85GZ0PI
 https://www.analyticsvidhya.com/blog/2016/04/complete-tutorial-tree-based-modeling-scratch-in-python/#nine
 * Random forest/decision tree/regression tree
 
+
 https://youtu.be/3kYujfDgmNk
 https://www.youtube.com/watch?v=p17C9q2M00Q
 * Reinforcement learning
@@ -30,6 +31,13 @@ https://machinelearningmastery.com/start-here/
 
 *Pandas Python tutorial video
 https://www.youtube.com/watch?v=Iqjy9UqKKuo&list=PLQVvvaa0QuDc-3szzjeP6N6b0aDrrKyL-&index=1
+
+The new deep learning specialization from Andrew Ng is really good to get good understanding on deep learning!
+https://www.coursera.org/specializations/deep-learning
+
+There is also an active data scientists/machine learning community on LinkedIn. Following are the list of the people I follow on LinkedIn.
+David Langer Eric Weber Randy Lao Carla Gentry Favio Vázquez Beau Walker Andriy Burkov Kate Strachnyi ♕ Kirill Eremenko Mark Meloon Richard Downes Tarry Singh Vin Vashishta .  
+
 
 
 
